@@ -1,0 +1,15 @@
+1. I'm building an interactive website
+2. HTML, CSS, Javascript will be used, as well as react and tailwind potentially
+3. For code style:
+  A. For naming conventions:
+    - Variables & functions: camelCase → `getUserData()`, `isLoading`
+    - React components: PascalCase → `UserCard.jsx`, `NavBar.jsx`
+    - CSS classes: kebab-case → `.user-card`, `.nav-bar`
+    - Constants: UPPER_SNAKE_CASE → `MAX_RETRIES`, `API_BASE_URL`
+    - Booleans: prefix with is/has/should → `isVisible`, `hasError`, `shouldRender`
+  B. For formatting:
+    - Indentation: 2 spaces, no tabs
+    - Semicolons: always use them
+    - Quotes: single quotes for JS, double quotes for JSX attributes
+    - Max line length: ~80-100 chars, wrap long lines
+    - Trailing commas in multi-line arrays/objects

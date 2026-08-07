@@ -27,7 +27,7 @@ The stack has not been finalized yet. The current plan is:
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/Frontend-Capstone.git
+git clone https://github.com/<maggie-matthias>/Frontend-Capstone.git
 cd Frontend-Capstone
 npm install
 ```
